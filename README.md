@@ -29,13 +29,6 @@ Technologies Used
 - VGA Graphics Mode
 - Real recordings from the MIT-BIH Arrhythmia Database
 
-Project Files
-
-File| Description
-"ECG.ASM"| Main source code
-"ECG.EXE"| Executable program
-"REC1.TXT" – "REC6.TXT"| ECG sample recordings
-
 How to Run
 
 1. Download or clone the repository.
